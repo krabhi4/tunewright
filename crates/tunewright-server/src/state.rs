@@ -86,7 +86,7 @@ impl AppState {
         // reqwest's rustls-no-provider feature panics on Client::build unless a
         // crypto provider is installed process-wide first; idempotent, so safe
         // for tests that construct AppState without going through main.
-        let _ = rustls::crypto::ring::default_provider().install_default();
+        let _ = rustls::crypto::aws_lc_rs::default_provider().install_default();
         let data_root = config.data_dir.clone();
         let http_client = reqwest::Client::builder()
             .redirect(reqwest::redirect::Policy::custom(|attempt| {

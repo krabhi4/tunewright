@@ -18,7 +18,7 @@ serde = { workspace = true }
 serde_json = { workspace = true }
 thiserror = { workspace = true }
 reqwest = { workspace = true }
-rustls = { version = "0.23.46", default-features = false, features = ["ring"] }
+rustls = { version = "0.23.46", default-features = false, features = ["aws_lc_rs"] }
 tracing = { workspace = true }
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
 rand = "0.10.4"
