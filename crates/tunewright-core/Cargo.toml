@@ -10,7 +10,7 @@ lofty = "0.26.0"
 image = { version = ">=0.25.10, <0.25.11", default-features = false, features = ["jpeg", "png"] }
 serde = { workspace = true }
 thiserror = { workspace = true }
-sha2 = "0.11.1"
+sha2 = "0.11.3"
 hex = { workspace = true }
 rayon = { workspace = true }
 regex = "1.13.2"
