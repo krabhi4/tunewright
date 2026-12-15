@@ -18,16 +18,16 @@ serde = { workspace = true }
 serde_json = { workspace = true }
 thiserror = { workspace = true }
 reqwest = { workspace = true }
-rustls = { version = "0.23.46", default-features = false, features = ["aws_lc_rs"] }
+rustls = { version = "0.23.48", default-features = false, features = ["aws_lc_rs"] }
 tracing = { workspace = true }
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
-rand = "0.10.4"
+rand = "0.10.5"
 rayon = { workspace = true }
 hex = { workspace = true }
 argon2 = "0.6"
 uuid = { version = "1.29.3", features = ["v4"] }
-jiff = { version = "1.0.3", default-features = false, features = ["std", "serde"] }
-sha2 = "0.11.1"
+jiff = { version = "1.1.1", default-features = false, features = ["std", "serde"] }
+sha2 = "0.11.3"
 base64 = "0.23.1"
 serde_urlencoded = "0.7.1"
 image = { version = ">=0.25.10, <0.25.11", default-features = false, features = ["jpeg", "png"] }
