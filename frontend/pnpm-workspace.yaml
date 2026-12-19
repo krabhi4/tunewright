@@ -25,3 +25,4 @@ minimumReleaseAgeExclude:
   - '@sveltejs/kit@3.5.2'
   - '@types/node@26.6.12'
   - vite@8.4.2
+  - svelte@5.61.0
