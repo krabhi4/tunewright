@@ -20,7 +20,7 @@ thiserror = { workspace = true }
 reqwest = { workspace = true }
 rustls = { version = "0.23.49", default-features = false, features = ["aws_lc_rs"] }
 tracing = { workspace = true }
-tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
 rand = "0.10.5"
 rayon = { workspace = true }
 hex = { workspace = true }
