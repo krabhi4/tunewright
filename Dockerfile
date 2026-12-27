@@ -1,5 +1,5 @@
 # Stage 1: Build frontend
-FROM --platform=$BUILDPLATFORM node:26.15.0-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818 AS frontend-builder
+FROM --platform=$BUILDPLATFORM node:26.15.1-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS frontend-builder
 WORKDIR /app/frontend
 COPY frontend/package.json frontend/pnpm-lock.yaml* frontend/pnpm-workspace.yaml* ./
 RUN npm install -g --allow-scripts=pnpm "$(node -p "require('./package.json').packageManager")"
@@ -11,7 +11,7 @@ RUN pnpm run build
 # Stage 2: Build Rust backend (cargo-chef splits dependency compilation into
 # its own cacheable layer).
 # Stable Rust, digest-pinned; Dependabot proposes digest bumps.
-FROM rust:1-bookworm@sha256:e8e9a26557403bec5a37ba8b0c3f57ec0992f984ade7dee820071ab418a86b85 AS chef
+FROM rust:1-bookworm@sha256:ee8a3230f0354f37138a93947f3e75893448215e160623e125340aa2da114b1d AS chef
 RUN cargo install cargo-chef --version 0.1.78 --locked
 WORKDIR /app
 
