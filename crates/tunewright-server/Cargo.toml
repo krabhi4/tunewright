@@ -25,7 +25,7 @@ rand = "0.10.5"
 rayon = { workspace = true }
 hex = { workspace = true }
 argon2 = "0.6"
-uuid = { version = "1.29.3", features = ["v4"] }
+uuid = { version = "1.30.0", features = ["v4"] }
 jiff = { version = "1.1.1", default-features = false, features = ["std", "serde"] }
 sha2 = "0.11.3"
 base64 = "0.23.1"
